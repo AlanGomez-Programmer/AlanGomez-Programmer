@@ -24,11 +24,13 @@ Algunos de mis objetivos son:
 
 ## 🌐 Lenguajes y tecnologías
 
-- Python 🐍
-- HTML5 🌐
-- CSS3 🎨
-- Java (POO - nivel básico)
-- Visual Basic .NET (nivel básico)
+<img src="./iconos/Python-Dark.svg" width="48"> 
+<img src="./iconos/HTML.svg" width="48"> 
+<img src="./iconos/CSS.svg" width="48"> 
+<img src="./iconos/Java-Light.svg" width="48"> 
+<img src="./iconos/MySQL-Dark.svg" width="48"> 
+
+
 
 ---
 
