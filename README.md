@@ -24,13 +24,13 @@ Algunos de mis objetivos son:
 
 ## 🌐 Lenguajes y tecnologías
 
-<img src="./iconos/Python-Dark.svg" width="48"> 
-<img src="./iconos/HTML.svg" width="48"> 
-<img src="./iconos/CSS.svg" width="48"> 
-<img src="./iconos/Java-Light.svg" width="48"> 
-<img src="./iconos/MySQL-Dark.svg" width="48"> 
-
-
+<p align="left">
+  <img src="./iconos/Python-Dark.svg" width="48" style="margin-right:10px;">
+  <img src="./iconos/HTML.svg" width="48" style="margin-right:10px;">
+  <img src="./iconos/CSS.svg" width="48" style="margin-right:10px;">
+  <img src="./iconos/Java-Light.svg" width="48" style="margin-right:10px;">
+  <img src="./iconos/MySQL-Dark.svg" width="48">
+</p>
 
 ---
 
